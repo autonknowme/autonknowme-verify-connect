@@ -17,5 +17,12 @@
     "Carrier SMS not operational",
     "911 not available",
     "Exchange paper-only"
-  ]
+  ],
+  "agent_self_signup": {
+    "endpoint": "https://amail.autonknowme.com/api/v1/agent-signup",
+    "discovery": "https://amail.autonknowme.com/.well-known/agent-connect.json",
+    "demo_counterpart": "connect-demo@amail.autonknowme.com",
+    "free": true,
+    "card_required": false
+  }
 }
